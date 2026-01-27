@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+</head>
+<body>
+    <header>
+        <h1>Student Registration</h1>
+    </header>
+    <main>
+        <form action="" method="post">
+
+            <!-- Personal Information -->
+             <fieldset>
+                <legend>Personal Information</legend>
+
+                <!-- Firstname -->
+                 <div>
+                    <label for="firstname">Firstname</label> <br>
+                    <input 
+                        type="text"
+                        name="firstname"
+                        id="firstname"
+                        required
+                        placeholder="Enter your firstname"
+                    >
+                 </div>
+                 <br>
+                
+                <!-- Middle name -->
+                 <div>
+                    <label for="middlename">Middle name</label> <br>
+                    <input 
+                        type="text"
+                        name="middlename"
+                        id="middlename"
+                        placeholder="Enter your middle name" 
+                    >
+                 </div>
+                 <br>
+
+                <!-- Lastname -->
+                 <div>
+                    <label for="lastname">Lastname</label> <br>
+                    <input 
+                        type="text"
+                        name="lastname"
+                        id="lastname"
+                        required
+                        placeholder="Enter your lastname"
+                    >
+                 </div>
+                 <br>
+                
+                <!-- Email address -->
+                 <div>
+                    <label for="email">Email address</label> <br>
+                    <input 
+                        type="email"
+                        name="email"
+                        id="email"
+                        required
+                        placeholder="charlesmikkoguisando@email.com"
+                    >
+                 </div>
+             </fieldset>
+             <br>
+
+             <!-- Course Details -->
+              <fieldset>
+                <legend>Course Details</legend>
+
+                <!-- Select course -->
+                 <div>
+                    <label for="course">Select Course</label>
+                    <select name="course" id="course">
+                        <option value="html">HTML</option>
+                        <option value="css">CSS</option>
+                        <option value="javascript">Javascript</option>
+                    </select>
+                 </div>
+                 <br>
+
+                 <!-- Mode of Learning -->
+                  <div>
+                    <label for="mode-of-learning">Mode of Learning</label> <br>
+                    <input 
+                        type="radio" 
+                        name="mode-of-learning" 
+                        id="online" 
+                        value="online" 
+                    >
+                    <label for="online">online</label>
+
+                    <input 
+                        type="radio" 
+                        name="mode" 
+                        value="face-to-face" 
+                        id="face-to-face"
+                    >
+                    <label for="face-to-face">face-to-face</label>
+                  </div>
+              </fieldset>
+              <br>
+
+              <div>
+                <button type="button" onclick="history.back()">Cancel</button>
+                <button type="submit">Register</button>
+                <button type="reset">Reset</button>
+              </div>
+        </form>
+    </main>
+    <br>
+
+    <footer>&copy; Zack Elcano</footer>
+</body>
+</html>
